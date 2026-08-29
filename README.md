@@ -2,16 +2,18 @@
 
 Event website for **Gumelar 2026 — Guyub Mahasiswa Lembur Garut**.
 
-The site is designed as a focused event landing page with a strong regional visual identity, event countdown, contextual information, venue map, and supporting sections for attendees.
+**Live:** [ormadagumelar.com](https://ormadagumelar.com)
+
+A production event landing page built with a strong regional visual identity, responsive layout, event countdown, contextual information, and venue guidance.
 
 ## Highlights
 
-- Responsive event landing page
-- Custom visual identity and Sundanese/Garut-inspired presentation
+- Responsive, mobile-first event experience
+- Custom Sundanese/Garut-inspired visual direction
 - Live countdown component
 - Event information and venue map
-- Reusable section-based component structure
-- Mobile-first layout
+- Reusable section-based React components
+- Deployed custom-domain production site
 
 ## Stack
 
@@ -41,6 +43,6 @@ npm run dev
 
 ## Context
 
-Built for Gumelar 2026, a gathering for students from Garut.
+Built and deployed for Gumelar 2026, a gathering for students from Garut.
 
 Developer: [Adi Haditya Nursyam](https://github.com/soezyxstt)
